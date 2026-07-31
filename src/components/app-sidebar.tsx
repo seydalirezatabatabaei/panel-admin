@@ -1,57 +1,26 @@
 import {
-    Sidebar,
-    SidebarContent,
-    SidebarFooter,
-    SidebarGroup,
-    SidebarGroupAction,
-    SidebarGroupContent,
-    SidebarGroupLabel,
-    SidebarHeader,
-} from "@/components/ui/sidebar"
-import { Book, Calendar, Home, Mail, Pen, Settings, User } from "lucide-react"
-
+  Sidebar,
+  SidebarContent,
+  SidebarFooter,
+  SidebarHeader,
+} from "@/components/ui/sidebar";
+import { Book, Calendar, Home, Mail, Pen, Settings, User } from "lucide-react";
+import SideBarItem from "./SideBarItem/SideBarItem";
 
 export function AppSidebar() {
-    return (
-        <Sidebar >
-            <SidebarHeader />
-            <SidebarContent>
-                <SidebarGroup>
-                    <SidebarGroupLabel className="flex gap-2"> <Home />  <span>Dashboard</span></SidebarGroupLabel>
-                   
-                </SidebarGroup>
-                <SidebarGroup>
-                    <SidebarGroupLabel className="flex gap-2"> <Book /><span>Courses</span></SidebarGroupLabel>
-                    
-                </SidebarGroup>
-                <SidebarGroup >
-                 
-                    <SidebarGroupLabel className="flex gap-2"><Pen/><span> Assignments</span></SidebarGroupLabel>
-                    
-                </SidebarGroup>
-                <SidebarGroup >
-                 
-                    <SidebarGroupLabel className="flex gap-2"><Calendar/><span> Calender</span></SidebarGroupLabel>
-                    
-                </SidebarGroup>
-                <SidebarGroup >
-                 
-                    <SidebarGroupLabel className="flex gap-2"><Mail/><span> Message</span></SidebarGroupLabel>
-                    
-                </SidebarGroup>
-                <SidebarGroup >
-                 
-                    <SidebarGroupLabel className="flex gap-2"><User/><span> Community</span></SidebarGroupLabel>
-                    
-                </SidebarGroup>
-                <SidebarGroup >
-                 
-                    <SidebarGroupLabel className="flex gap-2"><Settings/><span> Setting</span></SidebarGroupLabel>
-                    
-                </SidebarGroup>
-                <SidebarGroup />
-            </SidebarContent>
-            <SidebarFooter />
-        </Sidebar>
-    )
+  return (
+    <Sidebar>
+      <SidebarHeader />
+      <SidebarContent>
+        <SideBarItem Icon={Home} title="Dashboard" path="/" />
+        <SideBarItem Icon={Book} title="Courses" path="/courses" />
+        <SideBarItem Icon={Pen} title="Assignments" path="/assignments" />
+        <SideBarItem Icon={Calendar} title="Calendar" path="/calendar" />
+        <SideBarItem Icon={Mail} title="Messages" path="/messages" />
+        <SideBarItem Icon={User} title="Community" path="/community" />
+        <SideBarItem Icon={Settings} title="Settings" path="/settings" />
+      </SidebarContent>
+      <SidebarFooter />
+    </Sidebar>
+  );
 }

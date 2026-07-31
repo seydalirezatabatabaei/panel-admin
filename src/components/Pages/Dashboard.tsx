@@ -1,11 +1,13 @@
-function DashboardHandeling(){
+import { UserProfile1 } from "../dashboard/Profile";
+
+function DashboardPage(){
 
     return(
         <div >
-            dashbord
+            <UserProfile1/>
         </div>
     )
 
 }
 
-export default DashboardHandeling;
+export default DashboardPage;
