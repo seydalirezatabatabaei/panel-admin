@@ -9,9 +9,6 @@ import { GraduationCap } from "lucide-react";
 import { Outlet } from "react-router-dom";
 
 export default function Layout() {
-
-    
-
   return (
     <div className=" flex flex-col">
       <header className="flex gap-3 py-5 px-3 shadow shadow-gray-300 justify-between items-center">
@@ -32,7 +29,9 @@ export default function Layout() {
       <SidebarProvider className=" [&_[data-slot=sidebar-container]]:inset-y-20 [&_[data-slot=sidebar-container]]:border-0 ">
         <AppSidebar />
         <SidebarTrigger className=" absolute top-6 left-40" />
-        <main className="bg-gray-100  w-full m-4 rounded-4xl"><Outlet/></main>
+        <main className="flex-1 min-w-0 bg-gray-100 m-4 rounded-4xl overflow-auto">
+          <Outlet />
+        </main>
       </SidebarProvider>
     </div>
   );
