@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { SidebarGroup, SidebarGroupLabel } from "../ui/sidebar";
 import type React from "react";
+import { COLORS, useAppearanceStore } from "@/stores/appearanceStore";
 
 function SideBarItem({
   Icon,
@@ -12,20 +13,20 @@ function SideBarItem({
   path: string;
 }) {
   const location = useLocation();
+  const color = useAppearanceStore((s) => s.color);
+  const accent = COLORS.find((c) => c.id === color)?.hex ?? COLORS[0].hex;
+  const active = location.pathname === path;
 
   return (
     <SidebarGroup>
       <Link
         to={path}
-        className={location.pathname === path ? "bg-purple-100" : ""}
+        className="rounded-lg transition-colors"
+        style={active ? { backgroundColor: `${accent}1A` } : undefined}
       >
         <SidebarGroupLabel className="flex gap-2">
-          <Icon
-            className={location.pathname === path ? "text-purple-600" : ""}
-          />
-          <span className={location.pathname === path ? "text-purple-600" : ""}>
-            {title}
-          </span>
+          <Icon style={active ? { color: accent } : undefined} />
+          <span style={active ? { color: accent } : undefined}>{title}</span>
         </SidebarGroupLabel>
       </Link>
     </SidebarGroup>
