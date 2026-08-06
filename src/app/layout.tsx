@@ -39,8 +39,8 @@ export default function Layout() {
             [&_[data-slot=sidebar]]:bg-background"
         >
           <AppSidebar />
-          <main className="relative m-4 min-h-0 min-w-0 flex-1 overflow-auto rounded-4xl bg-muted [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
-            <SidebarTrigger className="absolute top-3 left-3 z-10" />
+          <main className="relative m-4 min-h-0 min-w-0 flex-1 overflow-auto rounded-4xl bg-muted scrollbar-none [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+        <SidebarTrigger className="absolute top-5 left-10 z-100" />
             <Outlet />
           </main>
         </SidebarProvider>
