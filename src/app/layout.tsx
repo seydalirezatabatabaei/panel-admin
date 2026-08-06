@@ -9,9 +9,6 @@ import { GraduationCap } from "lucide-react";
 import { Outlet } from "react-router-dom";
 
 export default function Layout() {
-
-    
-
   return (
     <div className=" flex flex-col">
       <header className="flex gap-3 py-5 px-3 shadow shadow-gray-300 justify-between items-center">
@@ -29,10 +26,15 @@ export default function Layout() {
           <SelectRole />
         </div>
       </header>
-      <SidebarProvider className=" [&_[data-slot=sidebar-container]]:inset-y-20 [&_[data-slot=sidebar-container]]:border-0 ">
+      <SidebarProvider
+        className="[&_[data-slot=sidebar-container]]:inset-y-20 [&_[data-slot=sidebar-container]]:border-0"
+        style={{ "--sidebar-width": "16rem" } as React.CSSProperties}
+      >
         <AppSidebar />
-        <SidebarTrigger className=" absolute top-6 left-40" />
-        <main className="bg-gray-100  w-full m-4 rounded-4xl"><Outlet/></main>
+        <SidebarTrigger className="absolute top-6 left-40" />
+        <main className="bg-gray-100 w-full m-4 rounded-4xl">
+          <Outlet />
+        </main>
       </SidebarProvider>
     </div>
   );
