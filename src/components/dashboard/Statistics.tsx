@@ -40,7 +40,7 @@ const stats = [
 
 export default function StatisticsCard() {
   return (
-    <Card className="w-full max-w-3xl rounded-2xl border border-gray-100 shadow-sm">
+    <Card className="w-full h-[250px] rounded-2xl border border-gray-100 shadow-sm">
       <CardHeader className="flex flex-row items-center justify-between pb-2">
         <h3 className="text-base font-semibold text-gray-900">Statistics</h3>
         <button className="flex items-center gap-1 rounded-lg border border-gray-200 px-3 py-1.5 text-sm text-gray-600 hover:bg-gray-50">
@@ -48,13 +48,12 @@ export default function StatisticsCard() {
           <ChevronDown className="h-4 w-4" />
         </button>
       </CardHeader>
-
       <CardContent>
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           {stats.map(({ icon: Icon, value, label, color, bg }) => (
             <div
               key={label}
-              className="flex flex-col items-center gap-2 rounded-xl border border-gray-100 py-6 text-center"
+              className="h-35 flex flex-col items-center gap-2 rounded-xl border border-gray-100 bg-slate-50 py-6 text-center"
             >
               <div
                 className={`flex h-10 w-10 items-center justify-center rounded-full ${bg}`}
