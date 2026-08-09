@@ -18,7 +18,7 @@ const cardData: CardData[] = [
         id: 1,
         title: "Total Messages",
         value: "1,284",
-        change: "+12%",
+        change: "⬆️12%",
         changeLabel: "from last week",
     },
     {
@@ -32,7 +32,7 @@ const cardData: CardData[] = [
         id: 3,
         title: "Replied Today",
         value: "18",
-        change: "+8%",
+        change: "⬆️8%",
         changeLabel: "from yesterday",
     },
 ];
@@ -70,7 +70,7 @@ const cardData: CardData[] = [
           <p className="text-xl font-bold">{card.value}</p>
           <p className="text-sm">
             {card.change ? (
-              <span className={card.change.startsWith('+') ? 'text-green-600' : ''}>
+              <span className={card.change.startsWith('⬆️') ? 'text-green-600' : ''}>
                 {card.change} {card.changeLabel}
               </span>
             ) : (<span className="text-[#F97316]">{card.changeLabel}</span>)}
