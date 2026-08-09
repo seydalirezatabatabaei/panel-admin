@@ -9,7 +9,7 @@ import SideBarItem from "./SideBarItem/SideBarItem";
 
 export function AppSidebar() {
   return (
-    <Sidebar>
+    <Sidebar variant="floating" collapsible="offcanvas">
       <SidebarHeader />
       <SidebarContent>
         <SideBarItem Icon={Home} title="Dashboard" path="/" />
