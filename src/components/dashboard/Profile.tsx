@@ -1,6 +1,6 @@
-import { Mail, MapPin, User } from "lucide-react";
+import { MapPin, User } from "lucide-react";
 
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -34,9 +34,7 @@ const UserProfile1 = ({
     avatar:
       "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar8.jpg",
     role: "Frontend Developer Student",
-    bio: "Crafting intuitive digital experiences with a focus on accessibility and user delight. Previously at Figma and Stripe.",
     location: " Tehran ,Iran",
-    // email: "alex.morgan@email.com",
     verified: true,
   },
   className,
