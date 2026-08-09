@@ -24,27 +24,27 @@ const SSiteInformation = () => {
       style={{ "--accent": accent } as React.CSSProperties}
     >
       
-      <div className="flex w-full min-w-0 gap-3 md:w-[220px] md:shrink-0 lg:w-[240px]">
-        <div
-          className="flex h-10 w-10 shrink-0 items-center-justify-center rounded-full"
-          style={{
-            backgroundColor: isDark ? `${accent}26` : `${accent}14`,
-            color: accent,
-          }}
-        >
-          <Globe size={20} />
-        </div>
+<div className="flex w-full min-w-0 gap-3 md:w-[220px] md:shrink-0 lg:w-[240px]">
+  <div
+    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full"
+    style={{
+      backgroundColor: isDark ? `${accent}26` : `${accent}14`,
+      color: accent,
+    }}
+  >
+    <Globe size={20} />
+  </div>
 
-        <div className="min-w-0">
-          <h3 className={`text-sm font-semibold ${isDark ? "text-white" : "text-slate-900"}`}>
-            Site Information
-          </h3>
+  <div className="min-w-0">
+    <h3 className={`text-sm font-semibold ${isDark ? "text-white" : "text-slate-900"}`}>
+      Site Information
+    </h3>
 
-          <p className={`mt-0.5 text-xs leading-relaxed ${isDark ? "text-slate-400" : "text-slate-500"}`}>
-            Update your site details and preferences.
-          </p>
-        </div>
-      </div>
+    <p className={`mt-0.5 text-xs leading-relaxed ${isDark ? "text-slate-400" : "text-slate-500"}`}>
+      Update your site details and preferences.
+    </p>
+  </div>
+</div>
 
       <div className="mt-1 flex w-full min-w-0 flex-1 flex-col gap-4 md:mt-0">
         <div className="min-w-0">
