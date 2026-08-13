@@ -26,7 +26,7 @@ const SSiteInformation = () => {
       
       <div className="flex w-full min-w-0 gap-3 md:w-[220px] md:shrink-0 lg:w-[240px]">
         <div
-          className="flex h-10 w-10 shrink-0 items-center-justify-center rounded-full"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full"
           style={{
             backgroundColor: isDark ? `${accent}26` : `${accent}14`,
             color: accent,

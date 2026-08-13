@@ -12,35 +12,22 @@ import {
 } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 import ProfileStatus from "../ui/status";
+import { useQuery } from "@tanstack/react-query";
+import { getUsers, updateProfile } from "@/services/api/profile";
 
-interface User {
-  name: string;
-  avatar?: string;
-  role?: string;
-  bio?: string;
-  location?: string;
-  email?: string;
-  verified?: boolean;
-}
 
-interface UserProfile1Props {
-  user?: User;
-  className?: string;
-}
+const UserProfile1 = () => {
 
-const UserProfile1 = ({
-  user = {
-    name: "Ali Ahmadi",
-    avatar:
-      "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar8.jpg",
-    role: "Frontend Developer Student",
-    location: " Tehran ,Iran",
-    verified: true,
-  },
-  className,
-}: UserProfile1Props) => {
+  const {data:user,isLoading,isError}= useQuery ({queryKey:['user'],queryFn:getUsers});
+  
+  if (isLoading) {
+    return <p>Loading...</p>;
+  }
+  if (isError) {
+    return <p>Error: {"Error"}</p>;
+  }
   return (
-    <section className={cn("w-full", className)}>
+    <section className={cn("w-full")}>
       <div className="w-full">
         <Card className="w-full h-[250px] rounded-2xl border border-gray-100 shadow-sm">
           <CardHeader className="pb-0">

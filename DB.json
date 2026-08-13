@@ -1,0 +1,285 @@
+{
+    "classes": [
+        {
+            "id": 1,
+            "title": "React Advanced",
+            "teacher": "Prof. John Smith",
+            "date": "Tomorrow",
+            "time": "10:00 AM",
+            "status": "Online",
+            "icon": "Atom",
+            "iconColor": "text-sky-500",
+            "bg": "bg-sky-100"
+        },
+        {
+            "id": 2,
+            "title": "TypeScript Fundamentals",
+            "teacher": "Dr. Sarah Wilson",
+            "date": "Today",
+            "time": "2:00 PM",
+            "status": "Online",
+            "icon": "FileCode2",
+            "iconColor": "text-purple-500",
+            "bg": "bg-purple-100"
+        },
+        {
+            "id": 3,
+            "title": "JavaScript Advanced",
+            "teacher": "Michael Brown",
+            "date": "Monday",
+            "time": "11:00 AM",
+            "status": "Offline",
+            "icon": "Code2",
+            "iconColor": "text-yellow-500",
+            "bg": "bg-yellow-100"
+        },
+        {
+            "id": 4,
+            "title": "Node.js & Express",
+            "teacher": "James Anderson",
+            "date": "Tuesday",
+            "time": "3:30 PM",
+            "status": "Online",
+            "icon": "Server",
+            "iconColor": "text-green-500",
+            "bg": "bg-green-100"
+        },
+        {
+            "id": 5,
+            "title": "Tailwind CSS",
+            "teacher": "Emily Davis",
+            "date": "Wednesday",
+            "time": "9:00 AM",
+            "status": "Online",
+            "icon": "Palette",
+            "iconColor": "text-pink-500",
+            "bg": "bg-pink-100"
+        },
+        {
+            "id": 6,
+            "title": "Git & GitHub",
+            "teacher": "Robert Taylor",
+            "date": "Thursday",
+            "time": "1:00 PM",
+            "status": "Offline",
+            "icon": "GitBranch",
+            "iconColor": "text-orange-500",
+            "bg": "bg-orange-100"
+        },
+        {
+            "id": 7,
+            "title": "React Query",
+            "teacher": "Daniel Miller",
+            "date": "Friday",
+            "time": "4:00 PM",
+            "status": "Online",
+            "icon": "Database",
+            "iconColor": "text-indigo-500",
+            "bg": "bg-indigo-100"
+        },
+        {
+            "id": 8,
+            "title": "Redux Toolkit",
+            "teacher": "Olivia Martinez",
+            "date": "Saturday",
+            "time": "10:30 AM",
+            "status": "Online",
+            "icon": "Layers",
+            "iconColor": "text-red-500",
+            "bg": "bg-red-100"
+        }
+    ],
+    "messages": [
+        {
+            "id": "1",
+            "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh8penCszY1Vzfmy_4c-63awEBszkkUewUhiQxhmP0jw&s=10",
+            "userName": "Ali Ahmadi",
+            "subject": "Registration Question",
+            "preview": "Hello, I can't complete my registration for the React Advanced course...",
+            "timestamp": "2 min ago",
+            "status": "New"
+        },
+        {
+            "id": "2",
+            "avatar": "https://m.gettywallpapers.com/wp-content/uploads/2023/07/The-Lord-Of-The-Rings-Pfp-for-profile.jpg",
+            "userName": "Sara Mohammadi",
+            "subject": "Assignment Submission",
+            "preview": "I've uploaded my assignment but it is still showing as \"Not Submitted\".",
+            "timestamp": "Yesterday",
+            "status": "Replied"
+        },
+        {
+            "id": "3",
+            "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvoJg774W8FTa2UGVmoGGL_JWdASYzO7lzfp9IWYGmHb5e0jYrR8JM3EqE&s=10",
+            "userName": "Amir Hosseini",
+            "subject": "Course Access Issue",
+            "preview": "I cannot access Lesson 4. It says I do not have permission.",
+            "timestamp": "2 days ago",
+            "status": "Closed"
+        },
+        {
+            "id": "4",
+            "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaOMO1D7AeTm88OEKQBiQkgo43ynyocSgb4L-hn2t6znoFJDKysYWZMjQ&s=10",
+            "userName": "Neda Ahmadi",
+            "subject": "Payment Confirmation",
+            "preview": "I made the payment 3 days ago but it is not updated in my dashboard.",
+            "timestamp": "3 days ago",
+            "status": "Pending"
+        },
+        {
+            "id": "5",
+            "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgjb-12yhyocNdOWMcCPF7LGFFhdGMoi0jFbg8gqfW-f63IQHsB6QatvQ&s=10",
+            "userName": "Mohammad Rezaei",
+            "subject": "Certificate Download",
+            "preview": "How can I download my completion certificate?",
+            "timestamp": "4 days ago",
+            "status": "Replied"
+        }
+    ],
+    
+  "users": [
+    {
+      "id": 1,
+      "name": "علی احمدی",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar1.jpg",
+      "role": "Frontend Developer Student",
+      "bio": "Frontend developer student",
+      "location": "Tehran, Iran",
+      "email": "ali.ahmadi@example.com",
+      "verified": true,
+      "courses": 12,
+      "certificates": 8,
+      "points": 245
+    },
+    {
+      "id": 2,
+      "name": "سارا محمدی",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar2.jpg",
+      "role": "UI Designer Student",
+      "bio": "UI/UX designer in training",
+      "location": "Shiraz, Iran",
+      "email": "sara.mohammadi@example.com",
+      "verified": true,
+      "courses": 9,
+      "certificates": 5,
+      "points": 198
+    },
+    {
+      "id": 3,
+      "name": "رضا کریمی",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar3.jpg",
+      "role": "Backend Developer Student",
+      "bio": "Learning Node.js and databases",
+      "location": "Isfahan, Iran",
+      "email": "reza.karimi@example.com",
+      "verified": false,
+      "courses": 7,
+      "certificates": 2,
+      "points": 132
+    },
+    {
+      "id": 4,
+      "name": "نگار حسینی",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar4.jpg",
+      "role": "Data Analyst Trainee",
+      "bio": "Data science enthusiast",
+      "location": "Mashhad, Iran",
+      "email": "negar.hosseini@example.com",
+      "verified": true,
+      "courses": 15,
+      "certificates": 10,
+      "points": 312
+    },
+    {
+      "id": 5,
+      "name": "امیر رضایی",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar5.jpg",
+      "role": "React Developer Student",
+      "bio": "Building projects with React",
+      "location": "Tabriz, Iran",
+      "email": "amir.rezaei@example.com",
+      "verified": true,
+      "courses": 11,
+      "certificates": 6,
+      "points": 267
+    },
+    {
+      "id": 6,
+      "name": "مریم موسوی",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar6.jpg",
+      "role": "Frontend Developer Student",
+      "bio": "Passionate about web design",
+      "location": "Karaj, Iran",
+      "email": "maryam.mousavi@example.com",
+      "verified": false,
+      "courses": 5,
+      "certificates": 1,
+      "points": 89
+    },
+    {
+      "id": 7,
+      "name": "حسین نوری",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar7.jpg",
+      "role": "DevOps Learner",
+      "bio": "Exploring cloud and CI/CD",
+      "location": "Rasht, Iran",
+      "email": "hossein.nouri@example.com",
+      "verified": true,
+      "courses": 8,
+      "certificates": 3,
+      "points": 154
+    },
+    {
+      "id": 8,
+      "name": "فاطمه قاسمی",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar8.jpg",
+      "role": "Mobile Developer Student",
+      "bio": "Learning React Native",
+      "location": "Tehran, Iran",
+      "email": "fatemeh.ghasemi@example.com",
+      "verified": true,
+      "courses": 14,
+      "certificates": 9,
+      "points": 289
+    },
+    {
+      "id": 9,
+      "name": "مهدی جعفری",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar9.jpg",
+      "role": "Frontend Developer Student",
+      "bio": "Focusing on TypeScript",
+      "location": "Kerman, Iran",
+      "email": "mehdi.jafari@example.com",
+      "verified": false,
+      "courses": 6,
+      "certificates": 2,
+      "points": 117
+    },
+    {
+      "id": 10,
+      "name": "زهرا صادقی",
+      "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar10.jpg",
+      "role": "Backend Developer Student",
+      "bio": "Learning Python and Django",
+      "location": "Yazd, Iran",
+      "email": "zahra.sadeghi@example.com",
+      "verified": true,
+      "courses": 10,
+      "certificates": 7,
+      "points": 223
+    }
+  ],
+  "profiles":{
+    "id": 10,
+    "name": "زهرا صادقی",
+    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar10.jpg",
+    "role": "Backend Developer Student",
+    "bio": "Learning Python and Django",
+    "location": "Yazd, Iran",
+    "email": "zahra.sadeghi@example.com",
+    "verified": true,
+    "courses": 10,
+    "certificates": 7,
+    "points": 223
+  }
+}
